@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Info</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 40px;
+            background: #f2f4f8;
+        }
+        form {
+            max-width: 420px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 24px;
+            border: 1px solid #d3d7df;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+        }
+        h2 {
+            margin-top: 0;
+            color: #21365b;
+        }
+        .field {
+            margin-bottom: 16px;
+        }
+        label {
+            display: block;
+            margin-bottom: 6px;
+            font-weight: 600;
+        }
+        input {
+            width: 100%;
+            padding: 10px;
+            border: 1px solid #acb3c7;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 12px;
+        }
+        button {
+            flex: 1;
+            padding: 10px 14px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: #ffffff;
+            font-size: 14px;
+        }
+        button.save {
+            background: #2f80ed;
+        }
+        button.reset {
+            background: #7f8fa4;
+        }
+        button:hover {
+            opacity: 0.95;
+        }
+    </style>
+</head>
+<body>
+    <h2>Contact Information</h2>
+    <form action="confirm.html" method="get">
+        <div class="field">
+            <label for="fullname">Name</label>
+            <input type="text" id="fullname" name="fullname" required autofocus placeholder="First and Last Name" title="Please enter your full name.">
+        </div>
+        <div class="field">
+            <label for="email">E-mail</label>
+            <input type="email" id="email" name="email" required placeholder="example@domain.com" title="Please enter a valid email address.">
+        </div>
+        <div class="field">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" required title="Please select your date of birth.">
+        </div>
+        <div class="field">
+            <label for="phone">Mobile Phone</label>
+            <input type="tel" id="phone" name="phone" required pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}" placeholder="nnn-nnn-nnnn" title="Phone number must be in the format nnn-nnn-nnnn.">
+        </div>
+        <div class="field">
+            <label for="zip">Zip Code</label>
+            <input type="text" id="zip" name="zip" required pattern="[0-9]{5}" placeholder="nnnnn" title="Zip code must be exactly 5 digits.">
+        </div>
+        <div class="buttons">
+            <button type="submit" class="save">Save</button>
+            <button type="reset" class="reset">Reset</button>
+        </div>
+    </form>
+</body>
+</html>
