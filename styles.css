@@ -1,0 +1,46 @@
+body {
+	font-family: Arial, Helvetica, sans-serif;
+	background-color: white;
+	margin: 1em auto;
+	width: min(500px, calc(100% - 2em));
+	padding: 0 2em;
+	border: 1px solid black;
+	border-radius: 1em;
+}
+
+h1 {
+	font-size: 150%;
+	color: cornflowerblue;
+	margin-bottom: 0.5em;
+}
+
+main {
+	margin-bottom: 1em;
+}
+
+label {
+	display: inline-block;
+	width: 6em;
+}
+
+input,
+button {
+	margin: 0 0.5em 1em 0;
+}
+
+input {
+	padding: 0.25em;
+}
+
+button {
+	padding: 0.35em 0.75em;
+	cursor: pointer;
+}
+
+#message {
+	color: red;
+}
+
+.hide {
+	display: none;
+}
